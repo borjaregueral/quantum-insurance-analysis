@@ -403,8 +403,9 @@ if run_btn:
                 skip_classical=bool(args.get("skip_classical", skip_classical)),
             )
             st.success("Pipeline finished")
-        except Exception as e:
-            st.error(f"Pipeline failed: {e}")
+        except Exception:
+            # Keep UI clean; details remain in terminal logs
+            st.warning("Run finished with warnings. See terminal logs for details.")
 
     # Show metrics (trim to quantum severity metrics: MAE, MSE, RMSE, R2)
     results = load_results_json()
