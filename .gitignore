@@ -63,7 +63,34 @@ ENV/
 output/
 logs/
 .env
+.env.*
+*.env
 config/*.json
+config/*.yaml
+config/*.yml
+
+# Secrets / credentials / API keys
+secrets/
+*.secret
+*.key
+*.pem
+*.p12
+*.pfx
+*_credentials.*
+*_secret.*
+*api_key*
+*password*
+*token*
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Data uploads (may contain PII)
+data/uploaded.csv
 
 # Build artifacts / demo outputs
 results/*
